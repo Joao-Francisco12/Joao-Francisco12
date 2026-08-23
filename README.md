@@ -71,13 +71,6 @@ Gosto de aprender novas tecnologias, transformar ideias em projetos práticos e 
 
 <br>
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Joao-Francisco12&theme=algolia&hide_border=false" />
-
-</div>
-
-
 ## 🚀 Projetos
 
 <div align="center">
