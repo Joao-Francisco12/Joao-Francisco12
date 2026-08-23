@@ -101,8 +101,6 @@ Atualmente venho desenvolvendo projetos acadêmicos e pessoais com foco em:
 * <img src="https://img.icons8.com/fluency/48/parallel-tasks.png" width="18" height="18"> **Estruturas de Dados e Algoritmos**
 * <img src="https://img.icons8.com/nolan/64/github.png" width="18" height="18"> **Git e GitHub**
 
----
-
 ## 📚 Atualmente estudando
 
 <div align="center">
@@ -121,11 +119,3 @@ Atualmente venho desenvolvendo projetos acadêmicos e pessoais com foco em:
 * 📌 Desenvolvimento de projetos práticos
 
 <br>
-
-<img src="https://komarev.com/ghpvc/?username=Joao-Francisco12&color=00BFFF&style=for-the-badge&label=VISITAS+NO+PERFIL" />
-
-<br><br>
-
-**João Francisco • Desenvolvedor / Estudante de ADS**
-
-</div>
