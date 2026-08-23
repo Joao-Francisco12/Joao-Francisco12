@@ -1,4 +1,4 @@
-## Joâo Francisco
+## João Francisco
 
 <!--
 **Joao-Francisco12/Joao-Francisco12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
