@@ -61,7 +61,7 @@ Gosto de aprender novas tecnologias, transformar ideias em projetos práticos e 
 
 <a href="https://github.com/Joao-Francisco12">
 
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Joao-Francisco12&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Joao-Francisco12&layout=compact&langs_count=8&theme=algolia&hide=Jupyter%20Notebook"/>
 
 <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Joao-Francisco12&layout=compact&langs_count=8&theme=algolia"/>
 
